@@ -127,10 +127,10 @@ return (
             {/* HEADER */}
             <div className="mb-8">
                 <h1 className="text-3xl md:text-4xl font-bold text-gray-800">
-                    My Todo List
+                    React Todo App
                 </h1>
                 <p className="text-gray-500 mt-2">
-                    Organize your day and get things done.
+                    Manage your daily tasks.
                 </p>
             </div>
 
@@ -159,10 +159,8 @@ return (
 
                 <button
                     onClick={() => setFilterStatus("all")}
-                    className={`px-5 py-2.5 rounded-xl font-medium transition ${
-                        filterStatus === "all"
-                        ? "bg-blue-600 text-white shadow-md"
-                        : "bg-gray-100 text-gray-600 hover:bg-gray-200"
+                    className={`px-5 cursor-pointer py-2.5 rounded-xl font-medium transition ${
+                        filterStatus === "all" ? "bg-blue-600 text-white shadow-md" : "bg-gray-100 text-gray-600 hover:bg-gray-200"
                     }`}
                 >
                     All Tasks
@@ -170,10 +168,8 @@ return (
 
                 <button
                     onClick={() => setFilterStatus("completed")}
-                    className={`px-5 py-2.5 rounded-xl font-medium transition ${
-                        filterStatus === "completed"
-                        ? "bg-green-600 text-white shadow-md"
-                        : "bg-gray-100 text-gray-600 hover:bg-gray-200"
+                    className={`px-5 py-2.5 cursor-pointer rounded-xl font-medium transition ${
+                        filterStatus === "completed" ? "bg-green-600 text-white shadow-md" : "bg-gray-100 text-gray-600 hover:bg-gray-200"
                     }`}
                 >
                     Completed
@@ -181,10 +177,8 @@ return (
 
                 <button
                     onClick={() => setFilterStatus("pending")}
-                    className={`px-5 py-2.5 rounded-xl font-medium transition ${
-                        filterStatus === "pending"
-                        ? "bg-orange-500 text-white shadow-md"
-                        : "bg-gray-100 text-gray-600 hover:bg-gray-200"
+                    className={`px-5 py-2.5 cursor-pointer rounded-xl font-medium transition ${
+                        filterStatus === "pending" ? "bg-orange-500 text-white shadow-md" : "bg-gray-100 text-gray-600 hover:bg-gray-200"
                     }`}
                 >
                     Pending
