@@ -84,7 +84,7 @@ const WeatherApp = () => {
         )}
 
         <p className="text-center text-gray-400 text-xs mt-5">
-          Weather data powered by WeatherAPI
+      
         </p>
 
       </div>
